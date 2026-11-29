@@ -19758,3 +19758,128 @@
 [2026-11-28 17:26:13] ======================================================================
 [2026-11-28 17:26:13] ✓ Run Complete
 [2026-11-28 17:26:13] ======================================================================
+[2026-11-29 17:28:36] ======================================================================
+[2026-11-29 17:28:36] JOB SEARCH AGENT - Starting Scrape
+[2026-11-29 17:28:36] ======================================================================
+[2026-11-29 17:28:36] Previously seen jobs: 3384
+[2026-11-29 17:28:36] 
+▶ Role: Full Stack Developer
+[2026-11-29 17:28:36]   Searching: 'Full Stack Developer' in Ohio...
+[2026-11-29 17:28:51] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:28:51]     Found 0 jobs (0 new)
+[2026-11-29 17:28:51]   Searching: 'Full Stack Engineer' in Ohio...
+[2026-11-29 17:28:53] Status Code: 200
+[2026-11-29 17:28:53] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:28:53] API Response Preview: {'status': 'OK', 'request_id': '9b1a9bc6-c774-4178-85c3-8e751a3dee78', 'parameters': {'query': 'Full Stack Engineer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'TE9FS2dCRnlVTE0yWmRNZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTEwTUc1Vll6SlFhREpVY2toeFMxVktPRzVaTUVKVVNXTlFSMjB0VG10TVpEZEdTazQxYnpaaFZqZFVlVTV3Y1RORlZEbHRhWGt3Y2taV2FFRlFSRlZpUjBoZk0ybDRWbVZxTVZreVUxSlJNbXR4UkVOQ1Z6ZDNaSGhUWTBKTU9FRkRkR1Z5ZFcxQ1RWSldhakp4TFhNMlgybGpaR0pOTVZWalZUWnVlamR1ZVhkQ09HWVNGekF5UVUxaE9UTndUR0pwZUhGMGMxQjRUVGRTYVZFNEdpSkJTRTR3UlRkR1V6SjJWbEYxWWpSYWJUY3pWRlE1YjJVdFUyaEdTVXRzWHpabjo2ZDQ5ODc2ZA', 'job_title': 'Specialist, Software Engineer - Fullstack - Java, Angular, Python', 'employer_name': 'Nationwide', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaaNcqN3PQvII6Lm6LOdrwod_zSOe6kvnpn9pi&s=0', 'employer_website': None, 'job_publisher': 'Careers At Nationwide', 'job_employment_type': 'Full-time', 'job_employment_typ
+[2026-11-29 17:28:53]     Found 10 jobs (2 new)
+[2026-11-29 17:28:53]   Searching: 'Full Stack Developer' in Cincinnati...
+[2026-11-29 17:29:08] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:29:08]     Found 0 jobs (2 new)
+[2026-11-29 17:29:08]   Searching: 'Full Stack Engineer' in Cincinnati...
+[2026-11-29 17:29:09] Status Code: 200
+[2026-11-29 17:29:09] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:09] API Response Preview: {'status': 'OK', 'request_id': 'b370da8c-458e-427e-9752-24e5af2cc63b', 'parameters': {'query': 'Full Stack Engineer in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'SXBET3VGT2VtUkFreG1EUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlZpU21nM1FuVkJjVTg0V1hCQmFWaFFNak5MUVdSSGNFUkRVR1ZpVUhnMWRqWkZRbTFJU2tVM01XTTNUakZRZDFsbVlqbFpiakJyVFZkak9WUTVabUl0ZUUxcllVZEhhMEppUlMxNE4yNHdObGxHV0ZWWmMzcDNabFEyWTNVMWNtYzVRMm8xTlVkV04xSlhWWFJzYW1oeWRsRmxaR2xDTkV0Q2RsUnpSa0ZCTUU1blVWQVNGelZIUVUxaE5Hb3RTM05IV1hkaWExQnVjRmR5YVZGdkdpSkJTRTR3UlRkR1NsazBSWFpoZEdnMk5IZ3plRTlYWld3MGFXaHpZbVpWY1haMzo2NGQ3ZGEzNg', 'job_title': 'Software Engineer - Full Stack Application Development', 'employer_name': 'Synovix, Inc.', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=2fc549f165d4112e', 'job_apply_is_direct
+[2026-11-29 17:29:09]     Found 10 jobs (5 new)
+[2026-11-29 17:29:09]   Searching: 'Full Stack Developer' in ...
+[2026-11-29 17:29:10] Status Code: 200
+[2026-11-29 17:29:10] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:10] API Response Preview: {'status': 'OK', 'request_id': 'e0256fd5-b1e9-4875-9772-378873b8fa4a', 'parameters': {'query': 'Full Stack Developer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'OEJka0EzRHR0T2tQRWhZNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTEyZFdKeGJsTkNSMkp4VEZNMU0zRTBaSGRtTlRGVk5WcHRkR0psT0UxVk5XNVRWV3hsUTNSb05WcG9TRjk1WkRsalMzcFFhRmwzVlVoWWRDMW1OSGxaWlhReFNGb3lRbUptWTFJemQwUmxkalphZWpkcVUwTkJWa3d4YTJOS2FsWTFkR1poUTJoWlRWRXllbEl0UzFSV0xXNVpMVzQ0WVZJd2FtSndVa1JOYTJKSWVWVVNGelZYUVUxaE9WQlZUalpYVkhkaWExQTFUSEZJY1ZGckdpSkJTRTR3UlRkSGJVd3ROMGxWYTFabVl5MXNSRkZWZFc1V2FGQlpUVTh0YzJKbjoyZTZkNDg2Mw', 'job_title': 'Remote Full Stack Developer', 'employer_name': 'Turing', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Monster', 'job_employment_type': 'Contractor', 'job_employment_types': ['CONTRACTOR'], 'job_apply_link': 'https://www.monster.com/job-openings/remote-full-stack-developer-washington-dc--aa87bde6-e2f0-464c-aa4a-7b078beac023
+[2026-11-29 17:29:10]     Found 10 jobs (7 new)
+[2026-11-29 17:29:10]   Searching: 'Full Stack Engineer' in ...
+[2026-11-29 17:29:11] Status Code: 200
+[2026-11-29 17:29:11] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:11] API Response Preview: {'status': 'OK', 'request_id': 'd63b38e3-c517-40d4-9185-13c83f7c5573', 'parameters': {'query': 'Full Stack Engineer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'TFliTVhabEJSSTJqV19GZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTR5YkhWd2MxOVpha2gxYzJ4emVuZFNSRzFZTFc5Q1VVRmpjbGRuV2taSlIyWXdWR3RMWWxsNVExSjZNRFZWYkdaNWJrNXBkR2w2ZEZsb2R6WktOVTlXZEZoamJubENOMFpJTTBSTE1VSkpZakU1YWpGdlRWSndjRGxwYTAxeFNrZHdXSFZEZVhKMExXcFNkbWRKWjIxSlgyUXljbW80TW0xR1FYaDBOVzUyVjI5ZlpFTVNGelZ0UVUxaE5GTnpVRXRFZEd0MlVWQjZPRk5GYjBGSkdpSkJTRTR3UlRkSWNHdFVWM1UxUmpGdFFWSklOMDA1WWkxeVpGRTFZM3BxWmxsMzo3NWFkNDcwYw', 'job_title': 'Full Stack Engineer, Product Risk & Compliance', 'employer_name': 'Meta', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrsPV50auya_P5N4t5W3jXXiFwdOQQhbhzNzhn&s=0', 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://ww
+[2026-11-29 17:29:11]     Found 10 jobs (7 new)
+[2026-11-29 17:29:11] 
+▶ Role: Software Engineer
+[2026-11-29 17:29:11]   Searching: 'Software Engineer' in Ohio...
+[2026-11-29 17:29:13] Status Code: 200
+[2026-11-29 17:29:13] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:13] API Response Preview: {'status': 'OK', 'request_id': '4a35a6df-663e-4762-a40d-1575d30bd2d1', 'parameters': {'query': 'Software Engineer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'd1RiNERON1dRLUFZQkhLU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzk1TFhCbFpFZzFOekUwZG1ZNE5qZGFiMWxJY1ZGWlNVSm9Ta0pFUkROVVkySlpNV2x5TFdnMGVpMXRVVGhpYkdGcVVXeDZSMk5ZVkZKUFNXZFFjazFvUTJsVE9IVnpiVWw0VUZOWmFUZHplR0Z5WjI4eFQySlpNMVJST1ZkcFFVRTFORGx6WjE5dFRVTmxhRFE0WkRKcmRVUnpibEpUZG1saWVUSXdkbU53WkRCelVHd1NGelpIUVUxaExXSTRRamR4Um5kaWExQnFXbDg1TkVFd0dpSkJTRTR3UlRkSFJGOUZZbk5WTVRCV1QwNVZlSFJqYjB3d05qUlFTRXd0TFVWUjo4Y2I0MWFlOA', 'job_title': 'Lead AI Software Engineer', 'employer_name': 'Robotics Technologies', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': None, 'job_employment_types': [], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=04af0a5e229a2e5b', 'job_apply_is_direct': False, 'apply_options': [{'apply_link': 'ht
+[2026-11-29 17:29:13]     Found 10 jobs (3 new)
+[2026-11-29 17:29:13]   Searching: 'Software Developer' in Ohio...
+[2026-11-29 17:29:14] Status Code: 200
+[2026-11-29 17:29:14] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:14] API Response Preview: {'status': 'OK', 'request_id': 'd03b4568-4c6b-4d7b-a530-cf3fc9443833', 'parameters': {'query': 'Software Developer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'TndKdDVwOGl0VEd3bWJubkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamRKWTFvMlowVk1iVk5JWjI5amFuZ3libTg1ZUUxYWRrbHFSVkprV2taRVZrWTRPRU5CTURSeWJUVXlTVzlIUlc5YVdHaHFTa0pCUTJOdlRsWmZNbDlmYjJKVWFFczNaSGw2ZFMxMGVFUndVemxJVVhWWVJXc3lUVTFDY2poQlR6bDNWWEUyYlVzeVVWWnhVRTVhWTBSVVNuZFFiekphVEhOS1lYSTNlblJTYmxSUmFXY1NGelpYUVUxaE5VeHhSVkJoU1hkaWExQjBOM280YTBGakdpSkJTRTR3UlRkSFdVVlRia3d5UVhoQ1VubGFPR2Q0VFZKTE1WRnNaWGhyVEVOUjo0Nzg1MGZhYQ', 'job_title': 'Software Developer', 'employer_name': 'Innomark Communications', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Adzuna', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.adzuna.com/details/5981853804', 'job_apply_is_direct': False, 'apply_options': [{'apply_link':
+[2026-11-29 17:29:14]     Found 10 jobs (4 new)
+[2026-11-29 17:29:14]   Searching: 'Software Engineer' in Cincinnati...
+[2026-11-29 17:29:15] Status Code: 200
+[2026-11-29 17:29:15] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:15] API Response Preview: {'status': 'OK', 'request_id': '05f2bd54-b85e-4916-b9c3-e04880307d5d', 'parameters': {'query': 'Software Engineer in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'Uk1sMnRDOWFxU1hidW10SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWh4WTAxcWVIVnpORVV6TmxBMFNIWkhWMFpmVDNWdWFGaHVaRzlhTTNWRWJHSlVTRE5UTkhkSVpIWkxaMm95UmpaRWFVUnVPRlZNUTBsT1RGTjJNMUZKYXpseldHUlNjR0o2TFRRMk5WaDZPR2t3U1dsd2FsRkliSGRTWDB4YVJUUlZaVmhvWkdoSWJUWkRNSEV6WTJSek1FSlNkakJxTFZZMmIyNUlhQzFXUTFwalJtc1NGelp0UVUxaE5sOUxTSEZRYVRWT2IxQjNZMU5JWjFGSkdpSkJTRTR3UlRkRk1VSjFVMjE2YWtwdk9WSnpYM05UZG1ZMVYyd3RNa0pCTjBKbjpkNWQyOWE0Zg', 'job_title': 'Staff Software Engineer', 'employer_name': 'Northrop Grumman', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT_IsOQ-SF8GK641nETEypzK-hq-db4z29PMwl&s=0', 'employer_website': None, 'job_publisher': 'LinkedIn', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https:/
+[2026-11-29 17:29:15]     Found 10 jobs (5 new)
+[2026-11-29 17:29:15]   Searching: 'Software Developer' in Cincinnati...
+[2026-11-29 17:29:30] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:29:30]     Found 0 jobs (5 new)
+[2026-11-29 17:29:30]   Searching: 'Software Engineer' in ...
+[2026-11-29 17:29:33] Status Code: 200
+[2026-11-29 17:29:33] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:33] API Response Preview: {'status': 'OK', 'request_id': 'a6b1ab0b-33a2-41d1-a660-fabc93a69c0e', 'parameters': {'query': 'Software Engineer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'MXZBNjRBUHFNOGhXUkhRWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2c1U0hOeFVUWkdNaTFxTmpGWVYwWjFPSGczV1ZkdU5reEhRVVZEV0VWa1RXVTFkVmxEVkZsSFJteDVTbTlFZUdoMWFrRnFhbEJaUzFSWldqaGFSR3BsVVVocFltWTNjMmhwT0hSdVJtZHplRlpTYjFobk5ucElZakpTWm0xVFpEaE1NMUZ3T1hkU1JWZHFOREZQUzJwMGRXVnVOVXRMZDNSdlJIa3diMk56UlhKUFlWSVNGMTlIUVUxaE5saFdSelZ1YWpKeWIxQnZaRTgzYVVGWkdpSkJTRTR3UlRkSFFTMTNiMUZQUjIxeVdURm5iREZTYlhaTFZYWlNTV0ZNUVhkQjowZDM0NzhiZg', 'job_title': 'Cloud Software Engineer (REMOTE)', 'employer_name': 'Koniag Government Services', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvwfgujauigksj7SKmE8oUEVCFT0ZH_gIUuEsr&s=0', 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'http
+[2026-11-29 17:29:33]     Found 10 jobs (9 new)
+[2026-11-29 17:29:33]   Searching: 'Software Developer' in ...
+[2026-11-29 17:29:35] Status Code: 200
+[2026-11-29 17:29:35] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:35] API Response Preview: {'status': 'OK', 'request_id': '673b7980-4544-4393-9dec-a256000b72fe', 'parameters': {'query': 'Software Developer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'M0JlazhTSy1ZRnlzc3V6eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXBuVURGRFV6bGhlRjkzY21jdFgwcDNTSE5uVUZrME1EaFNiVEoxZG5aTk4xOVZVR3RsWVhKdFNVbFVVblkyYm5sYWVDMUxjV2RKZUhkU1pUYzRiR2RpVTBsbFl6TlRlbkZzVTFkVFIzZDZSa0pmZWw4MFJHZ3hkVVZtVlhCM1V6ZGtiMDFYYldwR1FYZ3dZakV0ZEdKQmRrNTNjbWRIZEhwYWFHSnlSWEZrU2pCcWFrY1NGMTlYUVUxaE5EZG5VRXB0YkRKeWIxQjFZMDlyYjFGRkdpSkJTRTR3UlRkSWVsSjBaVU5UYjJWU1dVMDRiSFJ0TTIxWmJIbExOR1pQTlRWUjpiODU5NmRiZg', 'job_title': 'Mid-Level Software Developer', 'employer_name': 'Innovative Computer Solutions Group, Inc', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=c15922f91c478fdb', 'job_apply_is_direct': False, 'app
+[2026-11-29 17:29:35]     Found 10 jobs (12 new)
+[2026-11-29 17:29:35] 
+▶ Role: Data Engineer
+[2026-11-29 17:29:35]   Searching: 'Data Engineer' in Ohio...
+[2026-11-29 17:29:36] Status Code: 200
+[2026-11-29 17:29:36] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:36] API Response Preview: {'status': 'OK', 'request_id': '6f318d02-34e4-4f3a-acc5-a3a3d4df1cc8', 'parameters': {'query': 'Data Engineer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'amVTcWM2UEE3aHVvM1lfQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblo2VGpabFZrWlZZVUZtV0VGTWVqVTVhazFTTkRWR1YwbGtiVWM0UVhoUlNWVTNWUzFZZHpKcVdsbHBWbTVIUkVOalRUSjFVWEl4TkZOMllqQmxhRUZ0VmtSbmJXeHBNekl5WTFoa1gxOTZaMmxWVkVsSk5sOVJTMHAzZWxWUU9HNVhPV1ptT1hCMVVWVkVMVUpHTnpsZlR6Rk1WMDlHUWw5Wk5EWjVVMFZDTVRCQ2Ixa1NGMTh5UVUxaFgwUTJTVGd6YXpKeWIxQTRUa1IwYzFGM0dpSkJTRTR3UlRkR1VWWlJXak5pVURkcWJHZHpWVFJHTmtzeGQwUTRWR3BCV0VSUjpjNjEyZmU2Mg', 'job_title': 'Data Engineer Principal', 'employer_name': 'GD Information Technology', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Monster', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.monster.com/job-openings/data-engineer-principal-fairview-park-oh--c945781e-a285-419a-9c5f-
+[2026-11-29 17:29:36]     Found 10 jobs (1 new)
+[2026-11-29 17:29:36]   Searching: 'ETL Developer' in Ohio...
+[2026-11-29 17:29:37] Status Code: 200
+[2026-11-29 17:29:37] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:29:37] API Response Preview: {'status': 'OK', 'request_id': '8b3ba875-4ab7-40f2-9d04-06519dff531d', 'parameters': {'query': 'ETL Developer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'bnpLMlBMTFNoR2M5YzNIV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakowZW5SblMwYzNOekV3WWtGWlVFUllUVXR3YVhrME5YZDJiVGxFV0RJM1NFRklXSFZoVm1oRGMwRnlOMHhSVURaSGFYZDNNa1JZWVdoeUxWOUViVEp3TjFaVVRUSXdhSEpGYzFWNmJrNXJkRlp0UVV4NmJtdEJSbDh4V0dNdFdGaHdVbUpoU0dWSGRFUkNSa0V4UkhCelFWRTVSMkZvY0VwT1QwVXpaalIxVnpFd1FVc1NGMEZYUlUxaExVaEZRbHBNU1RBdGExQTFUM0pLTUVGakdpSkJTRTR3UlRkRmJ5MDJkM2M0ZVhodVRtZGpXR05HYXpaU1UzbDZkakpWUzA1QjpkNGFlMzgzMA', 'job_title': 'ETL Developer/ Data Engineer', 'employer_name': 'Atash Enterprises, LLC', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0vC4a0VLaHkcJeycuBCBnxeQCN1AX50Q-0UXB&s=0', 'employer_website': None, 'job_publisher': 'Dice', 'job_employment_type': 'Contractor', 'job_employment_types': ['CONTRACTOR'], 'job_apply_link': 'https:/
+[2026-11-29 17:29:37]     Found 10 jobs (3 new)
+[2026-11-29 17:29:37]   Searching: 'Data Engineer' in Cincinnati...
+[2026-11-29 17:29:53] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:29:53]     Found 0 jobs (3 new)
+[2026-11-29 17:29:53]   Searching: 'ETL Developer' in Cincinnati...
+[2026-11-29 17:30:08] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:30:08]     Found 0 jobs (3 new)
+[2026-11-29 17:30:08]   Searching: 'Data Engineer' in ...
+[2026-11-29 17:30:09] Status Code: 200
+[2026-11-29 17:30:09] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:30:09] API Response Preview: {'status': 'OK', 'request_id': '36595a07-7eb4-4f1b-bd5a-62881ac0a704', 'parameters': {'query': 'Data Engineer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'd042WWNTX2J0ZUd3UXBybUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalZCWTBveFIwcDZNM0l5Ykdsek56TkZNbUk0U21JNVExVnBaMmxUTldoTFUzZDJaSE5ZUVVGU09HTlRiV2R3YWpoalJGaGpjR0ozV2trMmFFRjBlV0pSWnpCbVpFUmhiVGRsYTNOME1VVk1XR3RUWjBjMFNXdExURFJmYnpORFFVZFpWWGczVm1GQmFVNXpZbFU1TUc5RU56WnBOVkowVmtwdlRVc3lVMkUwUjNOYU1IZ1NGMGxIUlUxaFgzRnJTMHN5Y2pZdFFWQjVOeTFGZVZFNEdpSkJTRTR3UlRkSFJuRnRRa3hRTlRrd2RuZGtTM2xyUW0xWlJITnlNVU5ZVkZaUjo3MjU2ZmY5Yg', 'job_title': '10Years ETL Data Engineer- Onsite', 'employer_name': 'GoIntellects Inc.', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=2c90c183f5dcdfe4', 'job_apply_is_direct': False, 'apply_options': [{'apply_l
+[2026-11-29 17:30:10]     Found 10 jobs (7 new)
+[2026-11-29 17:30:10]   Searching: 'ETL Developer' in ...
+[2026-11-29 17:30:25] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:30:25]     Found 0 jobs (7 new)
+[2026-11-29 17:30:25] 
+▶ Role: Data Analyst
+[2026-11-29 17:30:25]   Searching: 'Data Analyst' in Ohio...
+[2026-11-29 17:30:30] Status Code: 200
+[2026-11-29 17:30:30] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:30:30] API Response Preview: {'status': 'OK', 'request_id': 'cec28761-64fd-483c-8014-dbcdf2bff2ba', 'parameters': {'query': 'Data Analyst in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'ZTVwc3QySmR1VVVxMkJYN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkpqZDNweFYydDFjVXREZG1kVVRtbGlPVGczUTA1ZlZqSlFTVU0wY0ZreGRFRTJSazl2Y1VkSVVrOUhjV0pPT1dGalExRTFTbUp4TjNoMGExSk9Sa0o2UzJWS1UxQnBXazV2TlVaWldIUm5lbkpWZUdWd1kxZFFlbkI2YzJ4YU4zbDRRbWhSY2tOeFMyRXlNa2xsTXpWa2NqRkJNMDFWZWxJMFdGZDZWemxmUVVSQ01XSVNGMDB5UlUxaE9YRTBTVkJxVnpGelVWQm9ieTFmZVZGVkdpSkJTRTR3UlRkSFNrUjJNVXQzTlhneFZtMHpWMkpzU1MxbFRUUjNTM0ZNTlhCUjo5NTU3OTA0MQ', 'job_title': 'Quality Data Analyst', 'employer_name': 'GD Information Technology', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Monster', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.monster.com/job-openings/quality-data-analyst-fairview-park-oh--3dffb19d-4966-4c91-afca-1ef31c6
+[2026-11-29 17:30:30]     Found 10 jobs (1 new)
+[2026-11-29 17:30:30]   Searching: 'Business Analyst' in Ohio...
+[2026-11-29 17:30:32] Status Code: 200
+[2026-11-29 17:30:32] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:30:32] API Response Preview: {'status': 'OK', 'request_id': 'f95b8851-9d30-49ea-974b-f695251b784e', 'parameters': {'query': 'Business Analyst in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'Q0s4cURWcXZkTksxblB6V0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbE5WU0ZkaGFGOXVUMUZCVGtOQlJXeHpNakYzZEU1WmFVOTJkblpIZEVKTU0zUklPVzVFVlhWTlYzcFVkblF5V0dNMWJWQTNjRkJ6YVc1bVNVVTFUbXRUVlVGb2IweHZUV0ZTVVVaQ1NpMXFTMDVyYWpWVllrZEhSRUZFWDJoclpFdG1hbmw0Y0dWTmNUSkdTM2xXUVVaeE5ETTRSVGQyYUVKZllVeGtPRUkwYUdSbU5HY1NGMDR5UlUxaE9EWjJRbVY1ZW5GMGMxQm9OSFp5TFZGdkdpSkJTRTR3UlRkSFJsZEdNRGxoUzJoME4xUkRhWGRRVWtwaFpqUmplbWR3Y2taMzo3NGRlNzQ2Yw', 'job_title': 'Business Analyst 2', 'employer_name': 'Huntington', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzfWSLbIhgm0kHZrQzDrLPA6fwUGOqBrsETVDG&s=0', 'employer_website': None, 'job_publisher': 'Huntington Careers', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://hunting
+[2026-11-29 17:30:32]     Found 10 jobs (5 new)
+[2026-11-29 17:30:32]   Searching: 'Data Analyst' in Cincinnati...
+[2026-11-29 17:30:35] Status Code: 200
+[2026-11-29 17:30:35] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:30:35] API Response Preview: {'status': 'OK', 'request_id': '4171453c-0627-43e7-83a7-8ca960377ebe', 'parameters': {'query': 'Data Analyst in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'YmlQQ0lfa1B2NzZHUEk2UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkpIY0hoM2VHMXBVV0pYYTB0emMyZHZTelZQWlhnMk5sUlJSblpxWmtSU1VuWkhXRmg2YUdaTE5rVldia3hKUkROMWQxTnpkVkZHVkZCU1MwZDVUbUYxWkhSRVdHdGFjV05WTVZkeVVtTkxaRVJ5UmpGNlV6bFZXbEl3YWs1aE4zTlphbVkyUzJkMFZFWTVjR05KU0Y5WFUydHhZa1YwY2xBMlgwRnpYMWd3ZGxaeFNEVVNGMDlYUlUxaE5IbGZTMDVwZVcxMGExQXpTVlIyYzBGdkdpSkJTRTR3UlRkRlNtdHhkV0YwWmpZeWQzVjVRMUkyVGpoS01sUm1kREkxYm1KQjphMWQ4Zjg2NA', 'job_title': 'Data Analysis Tech', 'employer_name': 'TriHealth', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-XBIRSkuKykZloLHsMoiOY6x5RO8xsfZ2I5HT&s=0', 'employer_website': None, 'job_publisher': 'LinkedIn', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.linkedin.com
+[2026-11-29 17:30:35]     Found 10 jobs (7 new)
+[2026-11-29 17:30:35]   Searching: 'Business Analyst' in Cincinnati...
+[2026-11-29 17:30:38] Status Code: 200
+[2026-11-29 17:30:38] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-11-29 17:30:38] API Response Preview: {'status': 'OK', 'request_id': '495009cb-846b-44b9-b7b0-d108168f970d', 'parameters': {'query': 'Business Analyst in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'RVhNTFBYa3U3SWdENWhYR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1l3VDNaUldsWm5XV3RoUVZaTE0xRkxja0Z3WjBOSVlVeFhZMk01UVhsNFJFdDBVRWhHVlROU2ExcFhhbXRPVmxsUlZFWjZaelF0TkV3MU5sSjJka2RxVWxCRWVIazVPV3Q1TVVseE0zSTBOVE5XVkVkS1lsQTROVVU1ZDNWQ1UxcG9ZVEJTWm5WUFlraDJlR2hSY1ZoTmNGVm1NVWMxTVZCc05VTkZYMDVOTFhsa09XWVNGMUJIUlUxaE5FUmFSWEoxTW5GMGMxQnRUSEp4ZVVFd0dpSkJTRTR3UlRkSVoyNHRSMjVJYkhrMGVYUlhka2hvZWpOc1gwRmxTSEJKYWpSUjpkYTFhNmNhOQ', 'job_title': 'Co-op Business Analyst and Developer', 'employer_name': 'Co-op Cincy', 'employer_logo': 'https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://idealist.org&size=128', 'employer_website': None, 'job_publisher': 'Idealist', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTI
+[2026-11-29 17:30:38]     Found 10 jobs (8 new)
+[2026-11-29 17:30:38]   Searching: 'Data Analyst' in ...
+[2026-11-29 17:30:53] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:30:53]     Found 0 jobs (8 new)
+[2026-11-29 17:30:53]   Searching: 'Business Analyst' in ...
+[2026-11-29 17:31:08] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-11-29 17:31:08]     Found 0 jobs (8 new)
+[2026-11-29 17:31:08] 
+======================================================================
+[2026-11-29 17:31:08] Total API results: 160
+[2026-11-29 17:31:08] New jobs found: 34
+[2026-11-29 17:31:08] ✓ Saved 34 jobs to jobs_scheduled.csv
+[2026-11-29 17:31:08] Total jobs in database: 3418
+[2026-11-29 17:31:08] ======================================================================
+[2026-11-29 17:31:08] ✓ Run Complete
+[2026-11-29 17:31:08] ======================================================================
