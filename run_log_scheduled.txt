@@ -20157,3 +20157,127 @@
 [2026-12-02 06:40:06] ======================================================================
 [2026-12-02 06:40:06] ✓ Run Complete
 [2026-12-02 06:40:06] ======================================================================
+[2026-12-03 11:02:44] ======================================================================
+[2026-12-03 11:02:44] JOB SEARCH AGENT - Starting Scrape
+[2026-12-03 11:02:44] ======================================================================
+[2026-12-03 11:02:44] Previously seen jobs: 3531
+[2026-12-03 11:02:44] 
+▶ Role: Full Stack Developer
+[2026-12-03 11:02:44]   Searching: 'Full Stack Developer' in Ohio...
+[2026-12-03 11:02:46] Status Code: 200
+[2026-12-03 11:02:46] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:46] API Response Preview: {'status': 'OK', 'request_id': 'af316562-bad0-47a9-8670-e5489dcfe135', 'parameters': {'query': 'Full Stack Developer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'd21MTkk3WUdVT3QtMlRhOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmR3YXpad1RERXpSWHBPWjFSZlFWTjJZbUpVUzFscVJGZEdVVXd6Y0RGSFZubzRkMVJFTWpkSVdVeE5VbEpXVlVKU2MzZHhSV1F0YUdoZlVsWkZTVlI1TVVoMVdqVkJjRTlzUWtWellVaEhZVGxMWm1kSVl6VlNWMHhuTFY5WVZWUlpjRGhVTWxkUk4yZGxWbVZhVjBoTWMwMWxkVzlRTTNSS1VURnpiWFZrYVRsQllWQVNGMVpGZDFKaFgzSklUblJQVUhObFRWQjNZemQyYzBFNEdpSkJTRTR3UlRkSVpHMW9NVEZHVEhNd00weG9UamxLZFdzelYwNHRiMFZXWjB4Ujo0ZDAyYzJmYw', 'job_title': 'Full Stack Developer', 'employer_name': 'Tech Vista LLC', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Contractor', 'job_employment_types': ['CONTRACTOR'], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=a3d90bcbd07005d9', 'job_apply_is_direct': False, 'apply_options': [{'apply
+[2026-12-03 11:02:46]     Found 10 jobs (7 new)
+[2026-12-03 11:02:46]   Searching: 'Full Stack Engineer' in Ohio...
+[2026-12-03 11:02:47] Status Code: 200
+[2026-12-03 11:02:47] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:47] API Response Preview: {'status': 'OK', 'request_id': '30121e2d-342d-42f2-952a-bc9318490f54', 'parameters': {'query': 'Full Stack Engineer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'Nl9wNWRPYUhyWXF1TUpmQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVZHTW1ZeVNIVlJVMVJvY1RacFdrZ3phVFJUVG05VGFuaExUMVl5WkRWcFVURldORGRQWVVSQ05XOWFWWGROTUZJNGVEZDJXVkl5TjB4dVoxOWpUR2swVVRSbVRrY3RlbmhEY1dKd1QyOVZiV3BXZDB0S01HVjRaR3hyTVdkUU1tVmlNMjF2Tkc5c2FVeHFaM0V4VERCblpYZFlSa1ZtY1hRM2VIaE5abmxDY21WeU1GWVNGMVpyZDFKaExWUkZTR1p4VjI1bGMxQTBURXhtYjBGakdpSkJTRTR3UlRkSWVYQlRhbXQ1VWtGd2RGbEtaVEIxYVd0aU5rSjRNVkpwUkhkMzo3ZGUzYWI4Ng', 'job_title': 'Full Stack Engineer', 'employer_name': 'Robotics Technologies', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': None, 'job_employment_types': [], 'job_apply_link': 'https://www.indeed.com/viewjob?jk=f91240a084d555e7', 'job_apply_is_direct': False, 'apply_options': [{'apply_link': 'https:
+[2026-12-03 11:02:47]     Found 10 jobs (10 new)
+[2026-12-03 11:02:47]   Searching: 'Full Stack Developer' in Cincinnati...
+[2026-12-03 11:02:48] Status Code: 200
+[2026-12-03 11:02:48] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:48] API Response Preview: {'status': 'OK', 'request_id': '87a2b5f4-5f35-48a2-a3fb-ce5610b7c00c', 'parameters': {'query': 'Full Stack Developer in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'Mzl1Nl9HQmF1aEc4SE5kUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFJ3V0d4MWVrNVhkVEZCT1hwT2JqVklOMVo2VjBsSWJVMDBhbUZQUkdSM1VqSXhWVGh6YUVGQmFqazJTWGcxZDJ3NWNFbE1jV1ZmWldKV1JFWkpaQzFFZEcxUFNYb3dPVWN3UzBrMlUxZFlhMGRyUnpaM1gzSXlaemhhWmxoblMwcEhWekpXYlhRMFNVNVFlVmRGVkZORVZYTk9WVVpWYW04MUxUa3pkakYwVTJWcmIwUVNGMVl3ZDFKaE5XcFJTbVIxVkhObFRWQnlOM3BsTmtGWkdpSkJTRTR3UlRkRmVpMWljbFp4Tm5rM1RqZGxVbXN3Y3kxTFNYQldSWGRXVW1Sbjo0YWE3NTVkOQ', 'job_title': 'Full Stack Developer  Java, React & Agentic AI', 'employer_name': 'Lorhan Corporation', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Dice', 'job_employment_type': 'Contractor', 'job_employment_types': ['CONTRACTOR'], 'job_apply_link': 'https://www.dice.com/job-detail/90aed511-d7af-4187-aeca-998e9c9a8566', 'jo
+[2026-12-03 11:02:48]     Found 10 jobs (12 new)
+[2026-12-03 11:02:48]   Searching: 'Full Stack Engineer' in Cincinnati...
+[2026-12-03 11:02:50] Status Code: 200
+[2026-12-03 11:02:50] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:50] API Response Preview: {'status': 'OK', 'request_id': 'b1292ff5-51d4-4277-881d-9e1a1280fe90', 'parameters': {'query': 'Full Stack Engineer in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'WnVLSENOWm1kbEMzaU5mQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbU5uTFdSWk9EZEJOaTFLU1c1dWJHTXdSVlY2WjJoVlQweEZkRlJhVUV3ME9HTnZNemhKT1hwT1VVNUZPSGt6VmxaRVNHZFpWblZCTkRCcGQwcHJUMU15WWs5MkxVcHBjMTg0Yms5UlIwNXVPVms0YlZFMVpHa3llbmh4ZW5GT1pHSjRkMHN3VURNNGJYWmhlR3d0ZUhoVFdYVldUVzlEVlhJd09VMUtaVnBQUTFwR1VFd1NGMWRGZDFKaE9HNW9VRXhxWWpCUVJWQmZUV3BVTWtGVkdpSkJTRTR3UlRkSFVWRTRUSGg1V2paelRreGZSemhYVDJoeE5uTlFlRnBHTkhwMzoyOGFlMWVlYQ', 'job_title': 'Google Edge Full Stack Engineer - Customer Intelligence Growth', 'employer_name': 'Accenture Plc', 'employer_logo': None, 'employer_website': None, 'job_publisher': 'Monster', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www.monster.com/job-openings/google-edge-full-stack-engi
+[2026-12-03 11:02:50]     Found 10 jobs (15 new)
+[2026-12-03 11:02:50]   Searching: 'Full Stack Developer' in ...
+[2026-12-03 11:02:53] Status Code: 200
+[2026-12-03 11:02:53] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:53] API Response Preview: {'status': 'OK', 'request_id': '3055b24e-82fc-44de-8650-ceb8a2de72a1', 'parameters': {'query': 'Full Stack Developer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'MFF4N01HT0kxWlcycU9xT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXByWTJSVFIwNW9NQzFvYTBNMVJqRTNjMUp3VmpObVpGbE5RM2RMU1dSS1gyc3dRVk10ZWxWV1MyUnJSM2RZZFhCRFJHWk5jRXBIY21GTlVscHFSMmxrVUc5NVJqVktOMVptYTBkNmFYSjRPV1ZmY0ROU2NrVmtSMFZsYjBVMGRtNXhUbWhCVVRKck5tMVJUMFUwVFRSVFNWaEROWFZtVDI5RU5WRjFNVkE0TWtaQk5rd1NGMWN3ZDFKaE5sQnlSVXd6WjJ0UVNWQjNUblUyZDFFd0dpSkJTRTR3UlRkRk1scExZbEZ3ZUhKVFVFSmhTSEpYVnpVNFVXc3lTRE55VUcxQjpiYTJiMDk2Nw', 'job_title': 'Full Stack Developer - Tech Dev (TS/SCI Required)', 'employer_name': 'Kentro', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy_I3TS_IalhRS1wX5Qt-m5I5C0-iVc_1501gU&s=0', 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'http
+[2026-12-03 11:02:53]     Found 10 jobs (19 new)
+[2026-12-03 11:02:53]   Searching: 'Full Stack Engineer' in ...
+[2026-12-03 11:02:54] Status Code: 200
+[2026-12-03 11:02:54] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:54] API Response Preview: {'status': 'OK', 'request_id': 'f263ef35-8d0a-40c0-a7b9-4901a11efd56', 'parameters': {'query': 'Full Stack Engineer', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'eE9QQjBDZ1B4M2dOUHN3TUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalJ2WlVsaFdtWTNRalpxUmpCV1dYWk5XRzlMTTFGeVlYRkxXVVpXV0VaRE9VeENaRTlNYjFGNU4zVlNTa0Y0TUU1UE4yaDFNblJrZG5SdWJUWnpaMGxrUlhoWk4wcEdWazlwVWpGeGNISlJVRUYzWm1oNlZYQkVSVzVtVG1SVE4wRndNbWRVVTNocU1FSTRjRFYxYzFOQmRESXRXREEzTUZoMGEwZG5lR0ZEUm1kNlIzTVNGMWhWZDFKaE9YVjNURXhsWlRWT2IxQXpZVXRQYTBGUkdpSkJTRTR3UlRkSE9GcExUblJ6UVZkNFYwbDVkMTlaT0VKTWMwZEJWelUyY3paQjpjZDVhYjliNQ', 'job_title': 'Senior Manager, Full-stack Engineer (PL) (FINCORE)', 'employer_name': 'Capital One', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQs10RDe3UNykrDDS1GdWOFzLadY76FR6vn0DJ&s=0', 'employer_website': None, 'job_publisher': 'Capital One Careers', 'job_employment_type': 'Full-time and Part-time', 'job_employment_types': ['FUL
+[2026-12-03 11:02:54]     Found 10 jobs (23 new)
+[2026-12-03 11:02:54] 
+▶ Role: Software Engineer
+[2026-12-03 11:02:54]   Searching: 'Software Engineer' in Ohio...
+[2026-12-03 11:02:56] Status Code: 200
+[2026-12-03 11:02:56] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:02:56] API Response Preview: {'status': 'OK', 'request_id': '99645382-a89f-41f1-9b00-763e05627e8a', 'parameters': {'query': 'Software Engineer in Ohio', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'd045Ujh2aGljMGtpeUoydUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFJyTFdkdE16bE1aR3AzTW14YVV6SkhPWFJRVFZNeVRVNU1lRXhVVVMxS1NWRkJPVVo2VEZWdVUydGxiVXhNWTJwWE5tc3dka2xEY0RsVVZUZFhabFpzVUVsUlFsZHplRzQwVkdsUlJqVlVUMkZUVm0xb0xVOTFNSGxVYUZWbldXUlllbFJwZFZSTE5tdFZOMEpCYjBRelEyUTFkSFZZY0c5RGExODNNWGRZU1dkSU9WWVNGMWd3ZDFKaFgzWkdRamhQYTNCMFVWQjNjbGMyTFZGVkdpSkJTRTR3UlRkSWRYRnZNWGhJZGxVMlJHRkpWVWhFUWkxR2VYTklXamRHVEV4bjoyZGRlZjZhOQ', 'job_title': 'Jr Software Engineer', 'employer_name': 'Riverside Research Institute', 'employer_logo': 'https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://careers-riversideresearch.icims.com&size=128', 'employer_website': None, 'job_publisher': 'Riverside Research Institute - ICIMS', 'job_employment_type'
+[2026-12-03 11:02:56]     Found 10 jobs (3 new)
+[2026-12-03 11:02:56]   Searching: 'Software Developer' in Ohio...
+[2026-12-03 11:03:11] [ERROR] API failed: HTTPSConnectionPool(host='jsearch.p.rapidapi.com', port=443): Read timed out. (read timeout=15)
+[2026-12-03 11:03:11]     Found 0 jobs (3 new)
+[2026-12-03 11:03:11]   Searching: 'Software Engineer' in Cincinnati...
+[2026-12-03 11:03:12] Status Code: 200
+[2026-12-03 11:03:12] Keys returned: ['status', 'request_id', 'parameters', 'data']
+[2026-12-03 11:03:12] API Response Preview: {'status': 'OK', 'request_id': '81f15395-3c3a-4ca9-ac8c-e498074d26ad', 'parameters': {'query': 'Software Engineer in Cincinnati', 'num_pages': 1, 'date_posted': 'all', 'country': 'us', 'language': 'en'}, 'data': {'jobs': [{'job_id': 'ZTdjbWxhcUp3QkRHc3NRYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbDk1Y0ZRNWEydDBZVlJMVUcxQlJuWXdSakl3ZEdNemNGWlFia2RLVTBkS2FucElUWE5ZVFZKQmNuazBXVUY2YjNZMGQwcFlTM0JMUm0xNWJsVklSMkZVWkVScFkyWktSMU42TW5GWFIzaFFiVEpDZW14b2QyWklRMEpqVTJSNFFsRTBSbXhQTjJkNVoxWjZiM0k1Um5aeVYydHZXRGN4TlVKcGNWSjVOMDlQY2xad1dsb1NGMkl3ZDFKaE5GOXRTVjlRVHpWUFZWQnlPVmRUTUVGckdpSkJTRTR3UlRkSE1qVk9PV1ZhUWs1U1dFOTVOWEY2ZUhwR1VETjRUMmxQYTFKbjozZTRmZTliZA', 'job_title': 'Senior Software Engineer', 'employer_name': 'KPI Solutions', 'employer_logo': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkXlqMZRjbZeCV9BZxOGAXtaRNEV5QxXN2GNX8&s=0', 'employer_website': None, 'job_publisher': 'Indeed', 'job_employment_type': 'Full-time', 'job_employment_types': ['FULLTIME'], 'job_apply_link': 'https://www
+[2026-12-03 11:03:12]     Found 10 jobs (8 new)
+[2026-12-03 11:03:12]   Searching: 'Software Developer' in Cincinnati...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (8 new)
+[2026-12-03 11:03:13]   Searching: 'Software Engineer' in ...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (8 new)
+[2026-12-03 11:03:13]   Searching: 'Software Developer' in ...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (8 new)
+[2026-12-03 11:03:13] 
+▶ Role: Data Engineer
+[2026-12-03 11:03:13]   Searching: 'Data Engineer' in Ohio...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'ETL Developer' in Ohio...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Data Engineer' in Cincinnati...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'ETL Developer' in Cincinnati...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Data Engineer' in ...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'ETL Developer' in ...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13] 
+▶ Role: Data Analyst
+[2026-12-03 11:03:13]   Searching: 'Data Analyst' in Ohio...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Business Analyst' in Ohio...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Data Analyst' in Cincinnati...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Business Analyst' in Cincinnati...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Data Analyst' in ...
+[2026-12-03 11:03:13] Status Code: 429
+[2026-12-03 11:03:13] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:13]     Found 0 jobs (0 new)
+[2026-12-03 11:03:13]   Searching: 'Business Analyst' in ...
+[2026-12-03 11:03:14] Status Code: 429
+[2026-12-03 11:03:14] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-03 11:03:14]     Found 0 jobs (0 new)
+[2026-12-03 11:03:14] 
+======================================================================
+[2026-12-03 11:03:14] Total API results: 80
+[2026-12-03 11:03:14] New jobs found: 31
+[2026-12-03 11:03:14] ✓ Saved 31 jobs to jobs_scheduled.csv
+[2026-12-03 11:03:14] Total jobs in database: 3562
+[2026-12-03 11:03:14] ======================================================================
+[2026-12-03 11:03:14] ✓ Run Complete
+[2026-12-03 11:03:14] ======================================================================
