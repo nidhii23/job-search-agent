@@ -21685,3 +21685,120 @@
 [2026-12-16 04:10:36] ======================================================================
 [2026-12-16 04:10:36] ✓ Run Complete
 [2026-12-16 04:10:36] ======================================================================
+[2026-12-16 19:20:06] ======================================================================
+[2026-12-16 19:20:06] JOB SEARCH AGENT - Starting Scrape
+[2026-12-16 19:20:06] ======================================================================
+[2026-12-16 19:20:06] Previously seen jobs: 3562
+[2026-12-16 19:20:06] 
+▶ Role: Full Stack Developer
+[2026-12-16 19:20:06]   Searching: 'Full Stack Developer' in Ohio...
+[2026-12-16 19:20:06] Status Code: 429
+[2026-12-16 19:20:06] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:06]     Found 0 jobs (0 new)
+[2026-12-16 19:20:06]   Searching: 'Full Stack Engineer' in Ohio...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07]   Searching: 'Full Stack Developer' in Cincinnati...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07]   Searching: 'Full Stack Engineer' in Cincinnati...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07]   Searching: 'Full Stack Developer' in ...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07]   Searching: 'Full Stack Engineer' in ...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07] 
+▶ Role: Software Engineer
+[2026-12-16 19:20:07]   Searching: 'Software Engineer' in Ohio...
+[2026-12-16 19:20:07] Status Code: 429
+[2026-12-16 19:20:07] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:07]     Found 0 jobs (0 new)
+[2026-12-16 19:20:07]   Searching: 'Software Developer' in Ohio...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08]   Searching: 'Software Engineer' in Cincinnati...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08]   Searching: 'Software Developer' in Cincinnati...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08]   Searching: 'Software Engineer' in ...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08]   Searching: 'Software Developer' in ...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08] 
+▶ Role: Data Engineer
+[2026-12-16 19:20:08]   Searching: 'Data Engineer' in Ohio...
+[2026-12-16 19:20:08] Status Code: 429
+[2026-12-16 19:20:08] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:08]     Found 0 jobs (0 new)
+[2026-12-16 19:20:08]   Searching: 'ETL Developer' in Ohio...
+[2026-12-16 19:20:09] Status Code: 429
+[2026-12-16 19:20:09] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:09]     Found 0 jobs (0 new)
+[2026-12-16 19:20:09]   Searching: 'Data Engineer' in Cincinnati...
+[2026-12-16 19:20:09] Status Code: 429
+[2026-12-16 19:20:09] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:09]     Found 0 jobs (0 new)
+[2026-12-16 19:20:09]   Searching: 'ETL Developer' in Cincinnati...
+[2026-12-16 19:20:09] Status Code: 429
+[2026-12-16 19:20:09] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:09]     Found 0 jobs (0 new)
+[2026-12-16 19:20:09]   Searching: 'Data Engineer' in ...
+[2026-12-16 19:20:09] Status Code: 429
+[2026-12-16 19:20:09] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:09]     Found 0 jobs (0 new)
+[2026-12-16 19:20:09]   Searching: 'ETL Developer' in ...
+[2026-12-16 19:20:09] Status Code: 429
+[2026-12-16 19:20:09] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:09]     Found 0 jobs (0 new)
+[2026-12-16 19:20:09] 
+▶ Role: Data Analyst
+[2026-12-16 19:20:09]   Searching: 'Data Analyst' in Ohio...
+[2026-12-16 19:20:10] Status Code: 429
+[2026-12-16 19:20:10] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:10]     Found 0 jobs (0 new)
+[2026-12-16 19:20:10]   Searching: 'Business Analyst' in Ohio...
+[2026-12-16 19:20:10] Status Code: 429
+[2026-12-16 19:20:10] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:10]     Found 0 jobs (0 new)
+[2026-12-16 19:20:10]   Searching: 'Data Analyst' in Cincinnati...
+[2026-12-16 19:20:11] Status Code: 429
+[2026-12-16 19:20:11] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:11]     Found 0 jobs (0 new)
+[2026-12-16 19:20:11]   Searching: 'Business Analyst' in Cincinnati...
+[2026-12-16 19:20:11] Status Code: 429
+[2026-12-16 19:20:11] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:11]     Found 0 jobs (0 new)
+[2026-12-16 19:20:11]   Searching: 'Data Analyst' in ...
+[2026-12-16 19:20:11] Status Code: 429
+[2026-12-16 19:20:11] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:11]     Found 0 jobs (0 new)
+[2026-12-16 19:20:11]   Searching: 'Business Analyst' in ...
+[2026-12-16 19:20:11] Status Code: 429
+[2026-12-16 19:20:11] Response: {"message":"You have exceeded the MONTHLY quota for Requests on your current plan, BASIC. Upgrade your plan at https:\/\/rapidapi.com\/letscrape-6bRBa3QguO5\/api\/jsearch"}
+[2026-12-16 19:20:11]     Found 0 jobs (0 new)
+[2026-12-16 19:20:11] 
+======================================================================
+[2026-12-16 19:20:11] Total API results: 0
+[2026-12-16 19:20:11] New jobs found: 0
+[2026-12-16 19:20:11] No new jobs to save
+[2026-12-16 19:20:11] Total jobs in database: 3562
+[2026-12-16 19:20:11] ======================================================================
+[2026-12-16 19:20:11] ✓ Run Complete
+[2026-12-16 19:20:11] ======================================================================
